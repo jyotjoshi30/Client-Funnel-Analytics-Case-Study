@@ -13,22 +13,22 @@ Both financial advisory firms relied primarily on offline word-of-mouth referral
 
 1. **Stakeholder Requirement Gathering & BRD Mapping**
    * Conducted discovery sessions with firm founders to define target client segments (mutual funds, insurance advisory, wealth planning, and claim resolution).
-   * Translated business goals into structured page flows, lead-routing rules, and partner portal integrations.
+   * Translated business goals into structured page flows, lead-routing rules, and partner portal workflows.
 
 2. **Conversion Funnel & UX Optimization**
-   * **Maharshi Finserv (`maharshifinserv.com`):** Designed a lead-generation portal with automated inquiry routing, admin/partner workflows, and Google Business Profile integration to capture high-intent local and digital leads.
-   * **Shreemaa Investment (`shreemaainvestment.com`):** Built interactive financial calculators, service guides, and dedicated partner claim-resolution lead pathways (`Add New Lead`) to reduce friction between visitor research and consultation booking.
+   * **Maharshi Finserv (`maharshifinserv.com`):** Designed a lead-generation portal with automated webhook and email inquiry routing, partner onboarding/login gateways, and Google Business Profile integration to capture high-intent local and digital leads.
+   * **Shreemaa Investment (`shreemaainvestment.com`):** Built interactive financial calculators, categorized service guides, and a dedicated insurance claim-resolution inquiry pathway to reduce friction between visitor research and consultation booking.
 
 3. **Google Analytics & KPI Instrumentation**
-   * Configured **Google Analytics** across both production portals to track user acquisition channels, service-page engagement depth, CTA click-through rates, and lead form submissions.
+   * Configured **Google Analytics** across both production portals to track user acquisition channels, service-page engagement depth, outbound WhatsApp/CTA clicks, and consultation inquiries.
    * Established a structured KPI framework monitoring **Visitor-to-Inquiry Conversion Rate**, **Top Landing Pages**, and **Funnel Drop-Off Points**.
 
 ---
 
 ### 📊 Key Outcomes & Deliverables
-* **2 Live Commercial Portals** deployed and maintained in production with zero-downtime hosting.
-* **End-to-End Funnel Visibility:** Replaced unmeasured offline inquiries with trackable digital lead pipelines and automated email/webhook notifications.
-* **Actionable Business Insights:** Enabled founders to identify highest-demand advisory categories (SIP/mutual fund planning and insurance claim support) and prioritize follow-up response times.
+* **2 Live Commercial Portals** deployed and maintained in production.
+* **End-to-End Funnel Visibility:** Replaced unmeasured offline inquiries with trackable digital lead pipelines and automated webhook/email notifications.
+* **Actionable Business Insights:** Enabled founders to identify highest-demand advisory categories (SIP/mutual fund planning and insurance advisory) and prioritize follow-up response times.
 
 ---
 
