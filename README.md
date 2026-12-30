@@ -38,6 +38,13 @@ Both financial advisory firms relied primarily on offline word-of-mouth referral
 
 ---
 
+### 📂 Business & Analytics Documentation
+* [`docs/BRD_Maharshi_Finserv.md`](docs/BRD_Maharshi_Finserv.md) — Business Requirements Document for Maharshi Finserv's multi-product advisory and partner lead portal.
+* [`docs/BRD_Shreemaa_Investment.md`](docs/BRD_Shreemaa_Investment.md) — Business Requirements Document for Shreemaa Investment's advisory, financial calculator, and claim-resolution workflows.
+* [`docs/Funnel_KPI_Framework.md`](docs/Funnel_KPI_Framework.md) — Conversion funnel architecture and Google Analytics measurement plan.
+
+---
+
 ### 🖼️ Funnel & Portal Previews
 ![Maharshi Finserv Lead Portal](screenshots/maharshi_finserv_funnel.png)
 ![Shreemaa Investment Services & Lead Workflow](screenshots/shreemaa_investment_portal.png)
